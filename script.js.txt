@@ -1,0 +1,9 @@
+const form = document.getElementById("contactForm");
+const message = document.getElementById("formMessage");
+
+form.addEventListener("submit", function(e) {
+  e.preventDefault();
+  message.textContent = "Thank you for your message! I’ll get back to you soon.";
+  message.style.marginTop = "15px";
+  form.reset();
+});
